@@ -8,3 +8,12 @@ createRoot(document.getElementById("root")).render(
     <App />
   </StrictMode>,
 );
+
+
+/** برای تغییرات در ریپازیتوری :
+ * 
+ * git add .
+ * git commit -m "Update"
+ * git push
+ * 
+*/
